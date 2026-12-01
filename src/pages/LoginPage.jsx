@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import "../styles/Login.css";
+import "../styles/LoginPage.css";
 import { useState } from "react";
 import { FaWallet } from "react-icons/fa";
 import logo from "../assets/image.png";
